@@ -1,0 +1,16 @@
+# GitHub Pages settings for the Numerals: Construction Calculator support site
+# (https://devintissen.github.io/numerals-construction-support/).
+# GitHub builds the Markdown pages into HTML with _layouts/default.html.
+title: "Numerals: Construction Calculator"
+description: Support and privacy policy for Numerals, the construction calculator for Mac and Windows.
+email: numeralssupport@gmail.com
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+# The repository's own files, not pages of the site.
+exclude:
+  - README.md
+  - SECURITY.md
