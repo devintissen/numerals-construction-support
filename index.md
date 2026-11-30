@@ -64,6 +64,10 @@ The Mac App Store and the Microsoft Store deliver every update, and every future
 
 Your history, formulas and settings are saved only on your own computer. Numerals never sends them anywhere. The [privacy policy](privacy.html#deleting-your-information) explains how to delete them.
 
+### Can I rely on the answers?
+
+Numerals is built and tested carefully, but always check important measurements and the formulas you use before you cut, order or build. See the [terms of use](terms.html).
+
 ## System requirements
 
 - **Mac:** macOS 13 Ventura or later, on Apple silicon or Intel

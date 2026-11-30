@@ -4,6 +4,7 @@ Support site and privacy policy for **Numerals: Construction Calculator**, the c
 
 - **Support:** https://devintissen.github.io/numerals-construction-support/
 - **Privacy policy:** https://devintissen.github.io/numerals-construction-support/privacy.html
+- **Terms of use:** https://devintissen.github.io/numerals-construction-support/terms.html
 - **Contact:** numeralssupport@gmail.com
 - **Security:** see [SECURITY.md](SECURITY.md)
 
@@ -17,6 +18,7 @@ GitHub Pages builds the site from this repository's `main` branch (Settings → 
 |---|---|
 | `index.md` | The support page (App Store Connect **Support URL**) |
 | `privacy.md` | The privacy policy (App Store Connect **Privacy Policy URL**; Microsoft Partner Center) |
+| `terms.md` | Terms of use: check your work, no warranty, limitation of liability |
 | `SECURITY.md` | How to report a security problem, and how Numerals protects users |
 | `_config.yml` | Site title and the contact email used on every page |
 | `_layouts/default.html` | The header and footer around every page |

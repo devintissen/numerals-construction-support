@@ -1,0 +1,46 @@
+---
+title: Terms of use
+description: The terms for using Numerals, including that you should check important measurements and that Numerals comes without a warranty.
+---
+
+<h1>Terms of <span class="accent">use</span></h1>
+
+<p class="effective">Effective November 29, 2026</p>
+
+These terms apply to Numerals (sold as Numerals: Construction Calculator) and to this website. By using Numerals, you agree to them. If you got Numerals from the Mac App Store, Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies; if you got it from the Microsoft Store, the [Microsoft Store terms](https://www.microsoft.com/en-us/legal/terms-of-use) also apply. Where they differ, the store's terms take priority.
+
+## Check your work
+
+Numerals is a calculating tool. It is built and tested carefully, but any calculator can give a wrong answer if a number, unit or formula is entered incorrectly, or if the software has a mistake.
+
+- **Check important measurements and quantities** before you cut, order materials, quote a price or build.
+- **Check the formulas you use,** including the starter formulas that come with Numerals and any you create or edit. You are responsible for the formulas you write and the results you rely on.
+- Numerals is **not professional advice.** It doesn't replace an engineer, architect, inspector, building codes, manufacturers' instructions or your own judgement.
+
+## No warranty
+
+Numerals and this website are provided **"as is" and "as available,"** without any warranty, express or implied, including any warranty of accuracy, fitness for a particular purpose or merchantability, to the fullest extent the law allows.
+
+## Limitation of liability
+
+To the fullest extent the law allows, the developer of Numerals is **not liable** for any loss or damage that comes from using, or not being able to use, Numerals or this website. This includes wasted materials, rework, project delays, lost profits, incorrect quotes or estimates, and any indirect, incidental or consequential damages, even if the possibility of such damage was known.
+
+If the developer is found liable anyway, the total liability is limited to the amount you paid for Numerals.
+
+Some places don't allow certain warranties to be excluded or liability to be limited. Where that's the case, these limits apply only as far as the law allows, and you keep any rights the law gives you that can't be waived.
+
+## Your licence
+
+Buying Numerals gives you a personal licence to use it, not ownership of the software. Numerals is © 2026 Numerals, all rights reserved. You may not copy, resell, reverse engineer or redistribute it, except as the law or your store's terms allow.
+
+## Changes
+
+These terms may be updated from time to time. The date at the top shows when they last changed. Continuing to use Numerals after a change means you accept the updated terms.
+
+## Governing law
+
+These terms are governed by the laws of the Province of Manitoba and the federal laws of Canada that apply there.
+
+## Contact
+
+Questions about these terms? Email [{{ site.email }}](mailto:{{ site.email }}).
