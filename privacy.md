@@ -13,6 +13,8 @@ Numerals (sold as Numerals: Construction Calculator) is a construction calculato
 
 Numerals doesn't collect, send or share any information about you. It has no account, no analytics, no ads and no tracking, and it never connects to the internet. Everything you type stays on your own computer.
 
+The only time I receive personal information is if you choose to email me for support. That's explained [below](#if-you-email-me).
+
 ## What Numerals keeps on your computer
 
 So that it works the way you left it, Numerals saves a few things in its own folder on your computer:
@@ -29,6 +31,7 @@ This information never leaves your computer, and no one else, including me, can 
 - **No account or personal details.** Numerals never asks for your name, email address or any other personal details.
 - **No analytics or tracking.** Numerals doesn't record how you use it, and it doesn't track you across other apps or websites.
 - **No third parties.** No advertising, analytics or other outside services are built into Numerals.
+- **No selling or sharing.** I never sell, rent or trade personal information, and never share it for advertising.
 - **No access to your files, camera, microphone, location or contacts.** Numerals doesn't ask for any of them.
 
 ## The clipboard
@@ -45,20 +48,51 @@ Numerals is distributed through the Mac App Store and the Microsoft Store. When 
 
 If you've chosen to share crash and usage data with app developers in your Mac or Windows settings, Apple or Microsoft may give me anonymous crash reports and download statistics. I use these only to fix problems and improve Numerals. Numerals itself sends nothing; your operating system does this, only with your permission, and you can turn it off in your system settings at any time.
 
+## If you email me
+
+If you contact me at the support address, I receive whatever you choose to send: usually your email address, your name if it's part of your email account, your message and any screenshots or files you attach.
+
+- **Why:** only to answer you, fix the problem you reported or consider your suggestion.
+- **Where it's stored:** in the support mailbox, which is a Gmail account run by Google. Google may store it on servers outside Canada, including in the United States, where it can be subject to the laws of that country, including lawful access by courts or authorities there. Google handles it under its own [privacy policy](https://policies.google.com/privacy).
+- **Who sees it:** only me. I don't share it with anyone else unless the law requires it.
+- **How long it's kept:** as long as needed to help you, then no longer than two years after our last message, unless the law requires keeping it longer. You can ask me to delete it sooner at any time.
+- **Mailing lists:** I won't add you to a mailing list or send you marketing because you emailed me.
+
+## This website
+
+This website is hosted by GitHub Pages. It uses no cookies, no analytics and no tracking, and its fonts are stored on the site itself rather than loaded from another company. Like most web hosts, GitHub records visitors' IP addresses for security purposes; GitHub handles this under its own [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). I don't receive or use that information. Links to other sites, such as the App Store, are covered by those sites' own policies.
+
+## How long information is kept
+
+- **On your computer:** your history, formulas and settings stay until you delete them or uninstall Numerals. History keeps only your last 100 calculations; older ones are removed automatically.
+- **Support emails:** see [If you email me](#if-you-email-me).
+- **Anything else:** I don't have anything else about you to keep.
+
+## Keeping information safe
+
+The data Numerals saves never leaves your computer, so it's protected by your computer's own security, such as your login password and disk encryption. The support mailbox is protected with a strong, unique password and two-step verification. If a security problem ever exposed personal information I hold in a way that could seriously harm you, I would tell you and the authorities as the law requires.
+
 ## Deleting your information
 
 - **History:** open the menu, choose **See all** next to History, then **Clear**.
 - **Formulas and categories:** delete them in the app (right-click a formula, or edit categories).
 - **Everything:** uninstall Numerals. On a Mac, also delete the folder `~/Library/Containers/com.devintissen.numerals` to remove its saved settings, history and formulas. On Windows, uninstalling the Microsoft Store version removes them. If you installed Numerals with its Windows setup program instead, your formulas and settings are kept when you uninstall, in case you reinstall; delete the folder `%APPDATA%\Numerals` to remove them.
+- **Support emails:** email me and ask me to delete our conversation.
+
+## Your rights
+
+Depending on where you live, you may have the right to ask what personal information I hold about you, to correct it, to get a copy of it, to have it deleted or to withdraw your consent. In practice, the only information I could hold about you is a support email, and I'll help with any of these requests no matter where you live. Email me, and I'll reply within 30 days.
+
+If you're not satisfied with my answer, you can complain to your privacy regulator: in Canada, the [Office of the Privacy Commissioner of Canada](https://www.priv.gc.ca/); in Quebec, the [Commission d'accès à l'information](https://www.cai.gouv.qc.ca/); elsewhere, your local data protection authority.
 
 ## Children
 
-Numerals is suitable for all ages. Because it collects no information from anyone, it collects none from children.
+Numerals is suitable for all ages. Because it collects no information from anyone, it collects none from children. Children should ask a parent or guardian before emailing for support.
 
 ## Changes to this policy
 
 If Numerals ever changes how it handles information, this page will be updated and the effective date above will change. Any change that would collect information about you would be described here before it takes effect.
 
-## Contact
+## Privacy contact
 
-If you have a question about this policy or about Numerals, email [{{ site.email }}](mailto:{{ site.email }}).
+The developer of Numerals is responsible for protecting your personal information and acts as its privacy contact (also known as the person in charge of the protection of personal information). For any question, request or complaint about privacy or about Numerals, email [{{ site.email }}](mailto:{{ site.email }}).

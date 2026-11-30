@@ -31,7 +31,23 @@ Some places don't allow certain warranties to be excluded or liability to be lim
 
 ## Your licence
 
-Buying Numerals gives you a personal licence to use it, not ownership of the software. Numerals is © 2026 Numerals, all rights reserved. You may not copy, resell, reverse engineer or redistribute it, except as the law or your store's terms allow.
+Buying Numerals gives you a personal licence to use it on the devices your store's rules allow. It doesn't give you ownership of the software. Numerals is © 2026 Numerals, all rights reserved. You may not copy, resell, rent, reverse engineer or redistribute it, except as the law or your store's terms allow.
+
+This licence lasts until it ends. It ends automatically if you break these terms, and you can end it at any time by uninstalling Numerals.
+
+## Your formulas and data
+
+The formulas you create and the calculations you enter are yours. They stay on your computer, and I don't claim any rights to them. The [privacy policy](privacy.html) explains how they're handled.
+
+## Support and refunds
+
+Support for Numerals comes from me, not from Apple or Microsoft. See the [support page](./) for how to reach me.
+
+Purchases and refunds are handled by the store you bought from. To ask for a refund, follow the Mac App Store's or the Microsoft Store's refund process. Nothing in these terms takes away a refund or remedy that your store or the law gives you.
+
+## Using Numerals lawfully
+
+Use Numerals only in ways the law allows, and follow your store's terms when you do. You may not use or export Numerals where that would break export control or sanctions laws, including those of Canada and the United States.
 
 ## Changes
 
@@ -39,7 +55,14 @@ These terms may be updated from time to time. The date at the top shows when the
 
 ## Governing law
 
-These terms are governed by the laws of the Province of Manitoba and the federal laws of Canada that apply there.
+These terms are governed by the laws of the Province of Manitoba and the federal laws of Canada that apply there. If you're a consumer, you also keep the protection of any mandatory laws of the place where you live.
+
+## The rest of these terms
+
+- **If part of these terms can't be enforced,** that part is limited or removed only as much as needed, and the rest still applies.
+- **Not enforcing a term right away** doesn't mean giving up the right to enforce it later.
+- **These terms, the privacy policy and your store's terms** are the whole agreement about Numerals between you and its developer.
+- **Your licence is personal.** You can't transfer it to someone else except as your store allows.
 
 ## Contact
 
