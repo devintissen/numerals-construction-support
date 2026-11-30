@@ -26,4 +26,4 @@ To change the contact email everywhere, edit `email:` in `_config.yml` (and the 
 
 Fonts: Inter and Anton, both under the SIL Open Font License (see `assets/fonts/`).
 
-Copyright © 2026 Devin Tissen. All rights reserved.
+Copyright © 2026 Numerals. All rights reserved.

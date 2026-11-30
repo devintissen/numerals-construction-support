@@ -7,7 +7,7 @@ description: Numerals collects nothing. No account, no analytics, no tracking, a
 
 <p class="effective">Effective November 29, 2026</p>
 
-Numerals (sold as Numerals: Construction Calculator) is a construction calculator for Mac and Windows, made by Devin Tissen. This policy explains what happens to your information when you use it.
+Numerals (sold as Numerals: Construction Calculator) is a construction calculator for Mac and Windows, made by an independent developer. This policy explains what happens to your information when you use it.
 
 ## The short version
 
