@@ -5,7 +5,7 @@ description: The terms for using Numerals, including that you should check impor
 
 <h1>Terms of <span class="accent">use</span></h1>
 
-<p class="effective">Effective November 29, 2026</p>
+<p class="effective">Effective December 1, 2026</p>
 
 These terms apply to Numerals (sold as Numerals: Construction Calculator) and to this website. By using Numerals, you agree to them. If you got Numerals from the Mac App Store, Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies; if you got it from the Microsoft Store, the [Microsoft Store terms](https://www.microsoft.com/en-us/legal/terms-of-use) also apply. Where they differ, the store's terms take priority.
 
@@ -28,6 +28,19 @@ To the fullest extent the law allows, the developer of Numerals is **not liable*
 If the developer is found liable anyway, the total liability is limited to the amount you paid for Numerals.
 
 Some places don't allow certain warranties to be excluded or liability to be limited. Where that's the case, these limits apply only as far as the law allows, and you keep any rights the law gives you that can't be waived.
+
+## Your computer and your data
+
+Numerals saves your history, formulas and settings only on your own computer, so keeping that computer safe is up to you. That means keeping your operating system up to date, using a password and security software, and backing up anything important, such as with Time Machine or File History.
+
+To the fullest extent the law allows, the developer of Numerals isn't responsible if your data is lost, damaged or seen by someone else because of something outside Numerals itself, such as:
+
+- Malware, a virus or someone else getting into your computer or accounts
+- Your computer being lost, stolen, damaged or failing
+- A problem with your operating system, storage or backups
+- Someone else using your computer
+
+Numerals can't recover data that has been deleted or lost, because no copy of it exists anywhere else.
 
 ## Your licence
 

@@ -70,7 +70,7 @@ This website is hosted by GitHub Pages. It uses no cookies, no analytics and no 
 
 ## Keeping information safe
 
-The data Numerals saves never leaves your computer, so it's protected by your computer's own security, such as your login password and disk encryption. The support mailbox is protected with a strong, unique password and two-step verification. If a security problem ever exposed personal information I hold in a way that could seriously harm you, I would tell you and the authorities as the law requires.
+The data Numerals saves never leaves your computer, so it's protected by your computer's own security, such as your login password and disk encryption. Keeping your computer secure and backed up is up to you; see the [terms of use](terms.html#your-computer-and-your-data). The support mailbox is protected with a strong, unique password and two-step verification. If a security problem ever exposed personal information I hold in a way that could seriously harm you, I would tell you and the authorities as the law requires.
 
 ## Deleting your information
 
