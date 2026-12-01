@@ -15,7 +15,7 @@ Email for help, questions or feature ideas:
 
 <a class="email" href="mailto:{{ site.email }}">{{ site.email }}</a>
 
-I usually reply within 2 business days. To help me sort out a problem quickly, please include:
+I reply within 15 business days. To help me sort out a problem quickly, please include:
 
 - Your operating system and its version
 - Your Numerals version (shown at the bottom of the menu)
