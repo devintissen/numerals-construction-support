@@ -81,7 +81,7 @@ The data Numerals saves never leaves your computer, so it's protected by your co
 
 ## Your rights
 
-Depending on where you live, you may have the right to ask what personal information I hold about you, to correct it, to get a copy of it, to have it deleted or to withdraw your consent. In practice, the only information I could hold about you is a support email, and I'll help with any of these requests no matter where you live. Email me, and I'll reply and complete your request within 15 business days.
+Depending on where you live, you may have the right to ask what personal information I hold about you, to correct it, to get a copy of it, to have it deleted or to withdraw your consent. In practice, the only information I could hold about you is a support email, and I'll help with any of these requests no matter where you live. Email me, and I'll reply within 15 business days and complete your request within 30 days.
 
 If you're not satisfied with my answer, you can complain to your privacy regulator: in Canada, the [Office of the Privacy Commissioner of Canada](https://www.priv.gc.ca/); in Quebec, the [Commission d'accès à l'information](https://www.cai.gouv.qc.ca/); elsewhere, your local data protection authority.
 
